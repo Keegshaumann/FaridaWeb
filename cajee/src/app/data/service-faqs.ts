@@ -71,7 +71,7 @@ export const customOrthoticsFaqs: Faq[] = [
   },
   {
     q: "My foot drags since my stroke (foot drop). Will an ankle brace or AFO help?",
-    a: "An ankle foot orthosis, the moulded brace that holds the foot up so the toes clear the ground as the leg swings through, can help, but only as part of a rehabilitation programme. The UK's [NICE guideline on stroke rehabilitation in adults](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) says assessment for and treatment with ankle foot orthoses should be carried out as part of a stroke rehabilitation programme and performed by qualified professionals, that your ability to put the brace on must be assessed, and that its effectiveness is judged on comfort and on the speed and ease of walking. If it does not make walking easier, it is the wrong device.",
+    a: "An ankle foot orthosis, the moulded brace that holds the foot up so the toes clear the ground as the leg swings through, can help, but only as part of a rehabilitation programme. The UK's [NICE guideline on stroke rehabilitation in adults](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) says assessment for and treatment with ankle foot orthoses should be carried out as part of a stroke rehabilitation programme and performed by qualified professionals, that your ability to put the brace on must be assessed, and that its effectiveness is judged on comfort and on the speed and ease of walking. If it isn't comfortable or doesn't make walking easier, say so: it may need adjusting or a different design.",
   },
   {
     q: "Will a back brace straighten my child's scoliosis?",

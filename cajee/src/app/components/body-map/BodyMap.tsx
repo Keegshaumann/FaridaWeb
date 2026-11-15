@@ -147,6 +147,14 @@ function DetailPanel({ selected }: { selected: PainPoint | null }) {
               </div>
             )}
 
+            {selected.guide && (
+              <p className="mt-4 text-base leading-relaxed">
+                <Link to={selected.guide.to} className={serviceLinkClass}>
+                  {selected.guide.label}
+                </Link>
+              </p>
+            )}
+
             <div className="mt-6 flex flex-col gap-3">
               <Button
                 asChild

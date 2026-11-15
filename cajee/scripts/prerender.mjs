@@ -34,11 +34,18 @@ if (candidates.length === 0) throw new Error("No Edge/Chrome browser found for p
 const blogData = readFileSync(join(DIST, "..", "src", "app", "data", "blog-posts.ts"), "utf8");
 const blogSlugs = [...blogData.matchAll(/"slug":\s*"([^"]+)"/g)].map((m) => m[1]);
 
+// Condition guides (W60, 15 Nov 2026), from their data file the same way: the
+// top-level `slug: "..."` line of each guide in src/app/data/conditions.ts.
+const conditionData = readFileSync(join(DIST, "..", "src", "app", "data", "conditions.ts"), "utf8");
+const conditionSlugs = [...conditionData.matchAll(/^    slug: "([^"]+)",$/gm)].map((m) => m[1]);
+if (conditionSlugs.length === 0) throw new Error("No condition guide slugs found in conditions.ts");
+
 const ROUTES = [
   "/",
   "/about",
   "/services",
   "/conditions",
+  ...conditionSlugs.map((s) => `/conditions/${s}`),
   "/contact",
   "/blog",
   ...blogSlugs.map((s) => `/blog/${s}`),

@@ -1,3 +1,4 @@
+import { RichText } from "./blog/RichText";
 import { ChevronDown } from "lucide-react";
 import { imageSize } from "../data/image-sizes";
 import { responsiveImage } from "../data/responsive-images";
@@ -63,12 +64,12 @@ export function AccordionFeatureSection({
                   {mainDescriptionShort}
                 </p>
                 <p className="text-lg text-[var(--text-muted)] leading-relaxed mb-8 hidden lg:block">
-                  {mainDescription}
+                  <RichText text={mainDescription} />
                 </p>
               </>
             ) : (
               <p className="text-lg text-[var(--text-muted)] leading-relaxed mb-8">
-                {mainDescription}
+                <RichText text={mainDescription} />
               </p>
             )}
 

@@ -4,7 +4,7 @@
 // The real pixel size of every image in public/ and src/assets/, keyed by file
 // name, so an <img> can carry width and height attributes and the browser can
 // keep a space the right shape for it before the file arrives. Last generated
-// from 185 image files.
+// from 190 image files.
 
 export const IMAGE_SIZES: Record<string, [number, number]> = {
   "0c656bc256881f7d19efdc0720e6c85ef11b2335.webp": [1072, 1920],
@@ -46,6 +46,9 @@ export const IMAGE_SIZES: Record<string, [number, number]> = {
   "anatomical-foot-model-ankle-ligaments.jpg": [1200, 675],
   "anatomical-foot-model-ankle-ligaments.webp": [1600, 900],
   "are-custom-orthotics-worth-it.jpg": [1200, 675],
+  "baby-flat-head-awake-asleep.webp": [1200, 896],
+  "baby-flat-head-shapes-from-above.jpg": [1200, 675],
+  "baby-flat-head-shapes-from-above.webp": [1600, 900],
   "back.png": [900, 1700],
   "back.webp": [900, 1700],
   "bc7cb1d93a78168a45badcfc409e4f0629d4e07d.webp": [1920, 1280],
@@ -121,6 +124,8 @@ export const IMAGE_SIZES: Record<string, [number, number]> = {
   "diagram-wheelchair-standard.webp": [640, 640],
   "diagram-wrist-splint.webp": [640, 640],
   "does-my-child-need-orthotics.jpg": [1200, 675],
+  "drop-foot-afo-swing-diagram.jpg": [1200, 675],
+  "drop-foot-afo-swing-diagram.webp": [1600, 900],
   "e101d3ed40c991ab187e673779af5c0942eb599a.webp": [60, 60],
   "e5730945e19fdb01e509b02c9949458b5176689c.webp": [1072, 1920],
   "empty-waiting-room-blue-chairs.webp": [1600, 900],

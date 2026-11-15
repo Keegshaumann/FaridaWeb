@@ -4,6 +4,7 @@ import { HomePage } from "./pages/HomePage";
 import { AboutPage } from "./pages/AboutPage";
 import { ServicesPage } from "./pages/ServicesPage";
 import { ConditionsPage } from "./pages/ConditionsPage";
+import { ConditionGuidePage } from "./pages/ConditionGuidePage";
 import { ContactPage } from "./pages/ContactPage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
 import { TermsAndConditionsPage } from "./pages/TermsAndConditionsPage";
@@ -27,6 +28,7 @@ export const router = createBrowserRouter([
       { path: "about", Component: AboutPage },
       { path: "services", Component: ServicesPage },
       { path: "conditions", Component: ConditionsPage },
+      { path: "conditions/:slug", Component: ConditionGuidePage },
       { path: "contact", Component: ContactPage },
       { path: "blog", Component: BlogPage },
       { path: "blog/:slug", Component: BlogPostPage },

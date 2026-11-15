@@ -67,6 +67,9 @@ const PAGES = [
   ["/about", "monthly", "0.8", ["src/app/pages/AboutPage.tsx"]],
   ["/services", "monthly", "0.9", ["src/app/pages/ServicesPage.tsx"]],
   ["/conditions", "monthly", "0.9", ["src/app/pages/ConditionsPage.tsx", "src/app/components/body-map/BodyMap.tsx", "src/app/components/body-map/anatomy-data.ts"]],
+  // Condition guides (W60): content from conditions.ts, laid out by ConditionGuidePage.
+  ["/conditions/drop-foot", "monthly", "0.8", ["src/app/data/conditions.ts", "src/app/pages/ConditionGuidePage.tsx"]],
+  ["/conditions/flat-head-baby", "monthly", "0.8", ["src/app/data/conditions.ts", "src/app/pages/ConditionGuidePage.tsx"]],
   ["/contact", "monthly", "0.9", ["src/app/pages/ContactPage.tsx", "src/app/components/GoogleReviews.tsx"]],
   ["/services/prosthetics", "monthly", "0.9", ["src/app/pages/services/ProstheticsPage.tsx", ...SERVICE_SOURCES]],
   ["/services/custom-orthotics", "monthly", "0.9", ["src/app/pages/services/CustomOrthoticsPage.tsx", ...SERVICE_SOURCES]],

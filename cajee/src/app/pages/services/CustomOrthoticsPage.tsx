@@ -81,9 +81,7 @@ function HeelPainSection() {
         ))}
       </ul>
       <p className={`${body} mt-4`}>
-        A custom insole earns its cost when a ready-made one cannot fit the foot: a rigid deformity, a
-        diabetic foot at risk of ulceration, a genuine leg length difference, or a foot changed by
-        surgery or a neurological condition.
+        <RichText text="A custom insole [earns its cost](/blog/custom-orthotics-cost-south-africa) when a ready-made one cannot fit the foot: a rigid deformity, a diabetic foot at risk of ulceration, a genuine leg length difference, or a foot changed by surgery or a neurological condition." />
       </p>
 
       <h3 className={h3}>What happens at the assessment</h3>
@@ -103,6 +101,26 @@ function HeelPainSection() {
   );
 }
 
+// W60 (15 Nov 2026): crawlable links to the condition guides whose devices this
+// page provides (the custom AFO and the cranial remoulding helmet). Body text only;
+// title, meta and H1 untouched (T-85 runs to 7 Dec).
+function MoreConditions() {
+  return (
+    <section id="other-problems" className="scroll-mt-24">
+      <h2 className={h2}>Other problems we're often asked about</h2>
+      <ul className="list-disc space-y-2 pl-6">
+        <li className={item}>
+          <RichText text="A foot that drags or catches as you walk: [drop foot, and where an AFO brace comes in](/conditions/drop-foot)" />
+        </li>
+        <li className={item}>
+          <RichText text="A flat spot on a baby's head: [flat head in babies, and do helmets work?](/conditions/flat-head-baby)" />
+        </li>
+      </ul>
+      <p className={`${body} mt-4`}>Each guide says what to try first and when to see a doctor before you see us.</p>
+    </section>
+  );
+}
+
 export function CustomOrthoticsPage() {
   return (
     <ServicePageTemplate
@@ -113,7 +131,12 @@ export function CustomOrthoticsPage() {
       title="Custom Orthotics in Sandton"
       subtitle="For a foot that drags, a spine curving during growth, painful feet or a weak, unstable joint: braces, splints and insoles made for your body, designed to support and align it"
       whatIsIt="Orthotics are medical devices worn on the outside of the body. They're designed to support or align joints, muscles and limbs, or to improve how they work, when an injury, a neurological condition, developmental delay or a musculoskeletal disorder has affected them."
-      problemSection={<HeelPainSection />}
+      problemSection={
+        <>
+          <HeelPainSection />
+          <MoreConditions />
+        </>
+      }
       benefits={[
         "Support for walking pattern and posture",
         "Supporting weak or unstable joints",

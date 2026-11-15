@@ -192,7 +192,7 @@ export function HomePage() {
           <AccordionFeatureSection
             mainHeading="Supporting Movement and Independence"
             subHeading="Personalised Orthotic & Prosthetic Care"
-            mainDescription="Farida is a qualified Orthotist & Prosthetist. Her work covers orthotic and prosthetic care, medical compression and breast care, and it's centred on understanding the person behind the prescription. What she recommends is a clinical decision made for that patient, to support their comfort, function and independence."
+            mainDescription="Farida is a qualified Orthotist & Prosthetist. Her work covers orthotic and prosthetic care, medical compression and [breast care](/services/breast-prosthetics), and it's centred on understanding the person behind the prescription. What she recommends is a clinical decision made for that patient, to support their comfort, function and independence."
             features={[
               {
                 id: 1,

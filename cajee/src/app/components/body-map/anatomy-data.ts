@@ -26,6 +26,8 @@ export interface PainPoint {
   /** Mapped Farida Cajee-Botes service. */
   serviceName: string;
   serviceSlug: string;
+  /** A condition guide for this point, when one exists (W60). */
+  guide?: { to: string; label: string };
 }
 
 export const PAIN_POINTS: PainPoint[] = [
@@ -41,6 +43,7 @@ export const PAIN_POINTS: PainPoint[] = [
     blurb: "A custom-moulded helmet gently guides an infant's head shape during rapid skull growth.",
     serviceName: "Custom Orthotics",
     serviceSlug: "/services/custom-orthotics",
+    guide: { to: "/conditions/flat-head-baby", label: "Read first: flat head in babies, and do helmets work?" },
   },
   {
     id: "neck",
