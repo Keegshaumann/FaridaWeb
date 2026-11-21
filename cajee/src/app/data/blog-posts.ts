@@ -1458,7 +1458,7 @@ export const BLOG_POSTS: BlogPost[] = [
     "metaTitle": "Toe Walking in Children: When to Worry and When to Wait",
     "category": "Orthotics",
     "date": "2026-09-05",
-    "dateUpdated": "2026-11-20",
+    "dateUpdated": "2026-11-21",
     "author": "Farida Cajee-Botes",
     "image": "/blog/toddler-shoes-and-toy-trucks.webp",
     "imageAlt": "A pair of worn toddler shoes on a tiled floor next to toy trucks",
@@ -1478,7 +1478,7 @@ export const BLOG_POSTS: BlogPost[] = [
         "heading": "How do I tell harmless toe walking from the kind that needs checking?",
         "paragraphs": [
           "Ask your child to stand and walk with their heels flat on the floor. If they can do it easily, if they toe walk on both feet rather than one, and if the rest of their development is on track, the picture is reassuring. Many older children who keep toe walking [can't walk with their heels down](https://www.orthoinfo.org/en/diseases--conditions/toe-walking/), which makes it a useful thing to check at home.",
-          "[NHS paediatric physiotherapy advice](https://www.hacw.nhs.uk/leaflets-paeds-idiopathic-toe-walking/) lists what should prompt a conversation with your doctor: toe walking linked with pain, falling over, or difficulty with physical activities that used to be fine; toe walking on one leg only; a child who can't get their heels down when asked; and a child for whom getting the heels down makes standing or walking look awkward. Being born prematurely, a delay in speech, or a family history of toe walking also lower the threshold for arranging a proper look. None of these mean something is wrong. They mean that waiting another year to see what happens isn't the best plan."
+          "[NHS paediatric physiotherapy advice](https://www.hacw.nhs.uk/leaflets-paeds-idiopathic-toe-walking/) lists what should prompt a conversation with your doctor: toe walking linked with pain, falling over, or difficulty with physical activities that used to be fine; toe walking on one leg only; a child who can't get their heels down when asked; and a child for whom getting the heels down makes standing or walking look awkward. The list also includes being born prematurely, a delay in speech, or a family history of toe walking. None of these necessarily means something is wrong. They mean that waiting another year to see what happens isn't the best plan."
         ]
       },
       {
