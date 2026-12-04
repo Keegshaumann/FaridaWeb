@@ -16,7 +16,7 @@ export function ServicesPage() {
   const productCategories = [
     {
       title: "Custom Orthotics",
-      description: "Orthotic devices designed for you alone, to support the way your body moves and what you're working towards in rehab.",
+      description: "For a foot that drags, a spine curving during growth, painful feet or a weak, unstable joint: braces, splints and insoles made for your body.",
       image: offTheShelfImg,
       link: "/services/custom-orthotics",
       features: [
@@ -28,7 +28,7 @@ export function ServicesPage() {
     },
     {
       title: "Off-the-Shelf Orthotics",
-      description: "High-quality prefabricated orthotic devices for immediate support during recovery, injury management, or post-operative care.",
+      description: "For a sprained ankle, an unstable knee, a hand that goes numb at night, or support after an operation: ready-made braces and supports, fitted after an assessment.",
       image: mobilityAidsImg,
       link: "/services/off-the-shelf-orthotics",
       features: [
@@ -40,7 +40,7 @@ export function ServicesPage() {
     },
     {
       title: "Mobility Aids",
-      description: "Professional mobility equipment to support safe movement and independence in daily living and rehabilitation.",
+      description: "For anyone unsteady on their feet, at risk of a fall or coming home from hospital: walking aids and wheelchairs chosen for how you move.",
       image: customOrthoticsImg,
       link: "/services/mobility-aids",
       features: [
@@ -52,7 +52,7 @@ export function ServicesPage() {
     },
     {
       title: "Medical Compression",
-      description: "Our compression specialism: graduated compression stockings, pantyhose and made-to-measure compression garments in compression class A to class 3.",
+      description: "For swollen or aching legs, varicose veins and lymphoedema: graduated compression stockings, compression pantyhose and made-to-measure compression garments.",
       image: compressionGarmentsImg,
       link: "/services/compression",
       features: [
@@ -64,7 +64,7 @@ export function ServicesPage() {
     },
     {
       title: "Breast & Silicone Prosthetics",
-      description: "Breast, facial, finger and toe prostheses, with compassionate, dignified care and a focus on comfort and a natural look.",
+      description: "Breast forms and silicone prostheses after mastectomy or lumpectomy, fitted with privacy and dignity in Sandton or at home.",
       image: breastProstheticsImg,
       link: "/services/breast-prosthetics",
       features: [
@@ -76,7 +76,7 @@ export function ServicesPage() {
     },
     {
       title: "Upper & Lower Limb Prosthetics",
-      description: "Prosthetic legs and arms for people with limb loss, each made for one person and fitted for the way they live.",
+      description: "After an amputation or a limb difference: legs and arms made for you, fitted at the Sandton rooms or at your home or hospital bed.",
       image: limbProstheticsImg,
       link: "/services/prosthetics",
       features: [
@@ -93,7 +93,7 @@ export function ServicesPage() {
       <SEO
         fullTitle="Orthotic & Prosthetic Services Sandton | Farida Cajee-Botes"
         title="Orthotic, Prosthetic & Compression Services"
-        description="Prosthetics, custom orthotics, braces, medical compression, mobility aids and breast prostheses, fitted in Sandton or at your home."
+        description="For an injury, limb loss or swollen legs: orthotic and prosthetic services in Sandton or at home, from braces and insoles to prosthetics and compression."
         keywords="orthotist prosthetist South Africa, orthotic services, prosthetic services, medical compression services, compression stockings, compression garments, compression therapy South Africa, custom orthotics, off-the-shelf orthotics, mobility aids, breast prosthetics"
       />
       {/* Hero Section */}
