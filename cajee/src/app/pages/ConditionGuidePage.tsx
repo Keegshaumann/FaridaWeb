@@ -218,18 +218,19 @@ export function ConditionGuidePage() {
             <div className="mt-12 border-t border-[var(--purple-soft)]/40 pt-6">
               <h2 className="text-lg font-semibold text-[var(--text-dark)]">Sources</h2>
               <p className="mt-1 text-base text-[var(--text-muted)]">Last checked on {g.checked}.</p>
-              <ol className="mt-3 list-decimal space-y-2 pl-5">
+              {/* Each source is one whole-row link, about 46px tall, so it's an easy tap on phones */}
+              <ol className="mt-2 list-decimal pl-5">
                 {g.sources.map((s) => (
                   <li key={s.url} className="text-base leading-relaxed text-[var(--text-muted)]">
                     <a
                       href={s.url}
                       target="_blank"
                       rel="noopener"
-                      className="underline decoration-[var(--accent-purple)]/50 underline-offset-2 hover:text-[var(--text-dark)]"
+                      className="block py-2.5 hover:text-[var(--text-dark)]"
                     >
-                      {s.title}
-                    </a>{" "}
-                    ({s.publisher})
+                      <span className="underline decoration-[var(--accent-purple)]/50 underline-offset-2">{s.title}</span>{" "}
+                      ({s.publisher})
+                    </a>
                   </li>
                 ))}
               </ol>

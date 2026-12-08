@@ -75,8 +75,8 @@ export const CONDITION_GUIDES: ConditionGuide[] = [
     h1: "Drop Foot: When Your Foot Drags or Catches as You Walk",
     fullTitle: "Drop Foot (Foot Drop): Causes, What Helps & AFOs | Sandton",
     description:
-      "Foot dragging or catching when you walk? What drop foot is, its common causes, when to see a doctor first, and how an AFO brace is assessed and fitted in Sandton.",
-    intro: `Drop foot, also called foot drop, is when it's hard to lift the front of your foot and your toes. It usually affects one foot and can affect the way you walk ([NHS](${NHS_FD})). It is a sign of another problem, for example in a nerve, a muscle, the spine or the brain, so finding the cause comes first ([MedlinePlus](${MLP_FD})). This page is a guide, not a diagnosis.`,
+      "Foot dragging or catching when you walk? What drop foot is, its common causes, when to see a doctor first, and how an AFO brace is fitted in Sandton.",
+    intro: `Drop foot, also called foot drop, is when it's hard to lift the front of your foot and your toes. It is a sign of another problem, for example in a nerve, a muscle, the spine or the brain, so finding the cause comes first ([MedlinePlus](${MLP_FD})). This page is a guide, not a diagnosis.`,
     lead: {
       src: "/blog/drop-foot-afo-swing-diagram.webp",
       share: "/blog/drop-foot-afo-swing-diagram.jpg",
@@ -268,8 +268,8 @@ export const CONDITION_GUIDES: ConditionGuide[] = [
     h1: "Your Baby's Flat Head: What Helps, When to Worry, and Helmets",
     fullTitle: "Flat Head in Babies: When to Worry & Do Helmets Work?",
     description:
-      "A flat spot on your baby's head is common and usually improves as they grow. What helps at home, the signs that need a doctor, and what the evidence says about helmets.",
-    intro: `Some babies get a flat spot on the head a few months after birth, because they spend a lot of time lying down. It is usually nothing to worry about: it doesn't affect your baby's brain or development, and it usually gets better as they grow ([NHS](${NHS_FH})). Here is what helps, which signs need a doctor, and what the research says about helmets. This page is a guide, not a diagnosis.`,
+      "A flat spot on a baby's head is common and usually improves as they grow. What helps at home, when to see a doctor, and what the evidence says about helmets.",
+    intro: `Some babies get a flat spot on the head a few months after birth, because they spend a lot of time lying down. It is usually nothing to worry about: it doesn't affect your baby's brain or development, and it usually gets better as they grow ([NHS](${NHS_FH})). This page is a guide, not a diagnosis.`,
     lead: {
       src: "/blog/baby-flat-head-shapes-from-above.webp",
       share: "/blog/baby-flat-head-shapes-from-above.jpg",
@@ -370,13 +370,13 @@ export const CONDITION_GUIDES: ConditionGuide[] = [
             p: `In the UK, the NHS does not offer helmets or headbands for flat head syndrome, because there isn't enough evidence that they work ([NHS](${NHS_FH})).`,
           },
           {
-            p: `In a randomised trial in the Netherlands, 84 babies aged 5 to 6 months with moderate to severe flattening were assigned either to six months of helmet treatment or to no helmet. At age two, head shape had improved by the same amount in both groups, and about one in four babies in each group had fully recovered.`,
+            p: `In a randomised trial in the Netherlands, 84 babies aged 5 to 6 months with moderate to severe flattening were assigned either to six months of helmet treatment or to no helmet. At age two, head shape had improved by the same amount in both groups, and about one in four babies in each group had fully recovered ([BMJ, 2014](${HEADS_BMJ})).`,
           },
           {
             p: `Every parent in the helmet group reported at least one side effect, such as skin irritation, sweating, a bad smell, pain, or finding it harder to cuddle their baby. The researchers advised against a helmet as the standard treatment for healthy babies with moderate to severe flattening. The trial didn't include babies with very severe flattening, tight neck muscles (torticollis) or babies born early, so its result may not apply to them ([BMJ, 2014](${HEADS_BMJ})).`,
           },
           {
-            p: `The US Congress of Neurological Surgeons reviewed the evidence in 2016. Most of the studies were not randomised, but they showed more, and faster, improvement in head shape with a helmet than with repositioning or physiotherapy, especially when the flattening was severe and the helmet was used at the right time in infancy.`,
+            p: `The US Congress of Neurological Surgeons reviewed the evidence in 2016. Most of the studies were not randomised, but they showed more, and faster, improvement in head shape with a helmet than with repositioning or physiotherapy, especially when the flattening was severe and the helmet was used at the right time in infancy ([CNS guideline](${CNS_HELMET})).`,
           },
           {
             p: `Its guideline recommends a helmet for babies whose moderate to severe flattening persists after repositioning (the at-home steps above) and/or physiotherapy, and for moderate to severe flattening found at an older age. It grades both recommendations at Level II, the middle of its three levels, which it describes as "uncertain clinical certainty" ([CNS guideline](${CNS_HELMET})).`,
