@@ -67,7 +67,7 @@ const NHS_FH = "https://www.nhs.uk/conditions/flat-head-syndrome-plagiocephaly-b
 const NHS_CS = "https://www.nhs.uk/conditions/craniosynostosis/";
 const AAP_2011 = "https://pubmed.ncbi.nlm.nih.gov/22123884/";
 const HEADS_BMJ = "https://pmc.ncbi.nlm.nih.gov/articles/PMC4006966/";
-const CNS_HELMET = "https://www.cns.org/guidelines/browse-guidelines-detail/5-role-of-cranial-molding-orthosis-helmet-therapy";
+const CNS_HELMET = "https://portal.cns.org/Assets/16ca1501-e637-41a5-be54-287209bfba87/636985440887230000/plagiocephalygl-ch-5-orthotic-tx-pdf";
 
 export const CONDITION_GUIDES: ConditionGuide[] = [
   {
@@ -130,7 +130,7 @@ export const CONDITION_GUIDES: ConditionGuide[] = [
         heading: "See a doctor first",
         blocks: [
           {
-            p: `See your GP if you find it difficult to lift the front of your foot and toes. The GP will examine your leg and foot, watch how you walk, and may send you for tests such as an X-ray, ultrasound or CT scan to find the cause ([NHS](${NHS_FD})). Nerve and muscle tests or an MRI are sometimes used too ([MedlinePlus](${MLP_FD})).`,
+            p: `See your GP if you find it difficult to lift the front of your foot and toes. The GP will examine your leg and foot, watch how you walk, and may refer you to a specialist for tests such as an X-ray, ultrasound or CT scan to find the cause ([NHS](${NHS_FD})). Nerve and muscle tests or an MRI are sometimes used too ([MedlinePlus](${MLP_FD})).`,
           },
           {
             alert: {
@@ -148,7 +148,8 @@ export const CONDITION_GUIDES: ConditionGuide[] = [
                 "sciatica (pain down the back of the leg) on both sides",
                 "weakness or numbness in both legs that is severe or getting worse",
                 "numbness around or under your genitals or around your bottom",
-                "trouble starting to pee, not being able to pee, or not being able to control (or not noticing) when you need to pee or poo, when that isn't normal for you",
+                "trouble starting to pee, not being able to pee, or not being able to control when you pee, when that isn't normal for you",
+                "not noticing when you need to poo, or not being able to control when you poo, when that isn't normal for you",
               ],
             },
           },
@@ -195,7 +196,7 @@ export const CONDITION_GUIDES: ConditionGuide[] = [
             p: `One brace used for drop foot is an ankle-foot orthosis (AFO): a brace for the lower leg and foot that helps hold the foot up, so the toes can clear the ground as the leg swings through. Braces like this help support the foot and keep it in a more normal position ([MedlinePlus](${MLP_FD})). Treating the cause is a separate job, which is why the doctor's visit comes first.`,
           },
           {
-            p: `After a stroke, the UK's guideline from NICE (the National Institute for Health and Care Excellence) says to consider an AFO for people who have trouble clearing the foot as they walk, for example those who trip and fall. It says to do this as part of a stroke rehabilitation programme, with the assessment and fitting done by qualified professionals. It also says to check that the person can put the AFO on, or has the help to do it, and to judge it on comfort and on the speed and ease of walking ([NICE](${NICE_STROKE})).`,
+            p: `After a stroke, the UK's guideline from NICE (the National Institute for Health and Care Excellence) says to consider an AFO for people who have trouble clearing the foot as they walk, for example those who trip and fall. It says this should only be done as part of a stroke rehabilitation programme, with the assessment and fitting done by qualified professionals. It also says to check that the person can put the AFO on, or has the help to do it, and to judge it on comfort and on the speed and ease of walking ([NICE](${NICE_STROKE})).`,
           },
           {
             p: `A pooled analysis of 19 studies of people after a stroke found that they walked faster, with longer steps, while wearing an AFO. The studies measured the effect straight away or over a short time ([Scientific Reports, 2021](${AFO_REVIEW})).`,
@@ -257,8 +258,8 @@ export const CONDITION_GUIDES: ConditionGuide[] = [
         url: AFO_REVIEW,
       },
     ],
-    checked: "15 November 2026",
-    dateModified: "2026-11-15",
+    checked: "8 December 2026",
+    dateModified: "2026-12-08",
     condition: { name: "Foot drop", alternateName: ["Drop foot"] },
     relatedSlugs: ["orthotist-home-visits-gauteng", "medical-aid-prosthetics-orthotics-cover", "referral-orthotist-prosthetist-first-visit"],
   },
@@ -448,8 +449,8 @@ export const CONDITION_GUIDES: ConditionGuide[] = [
         url: CNS_HELMET,
       },
     ],
-    checked: "15 November 2026",
-    dateModified: "2026-11-15",
+    checked: "8 December 2026",
+    dateModified: "2026-12-08",
     condition: {
       name: "Flat head syndrome (positional plagiocephaly and brachycephaly)",
       alternateName: ["Plagiocephaly", "Brachycephaly", "Flat head syndrome"],

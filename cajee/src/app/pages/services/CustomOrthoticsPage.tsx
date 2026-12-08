@@ -107,7 +107,7 @@ function HeelPainSection() {
 function MoreConditions() {
   return (
     <section id="other-problems" className="scroll-mt-24">
-      <h2 className={h2}>Other problems we're often asked about</h2>
+      <h2 className={h2}>Other problems these devices are used for</h2>
       <ul className="list-disc space-y-2 pl-6">
         <li className={item}>
           <RichText text="A foot that drags or catches as you walk: [drop foot, and where an AFO brace comes in](/conditions/drop-foot)" />
