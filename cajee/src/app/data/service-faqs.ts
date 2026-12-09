@@ -63,7 +63,7 @@ export const customOrthoticsFaqs: Faq[] = [
   },
   {
     q: "My child has flat feet. Do they need arch supports?",
-    a: "Almost certainly not. [NHS guidance](https://www.nhs.uk/conditions/flat-feet/) is that most children have flat feet when they are young and usually develop arches on the inner side of the foot between three and ten years of age, and that insoles will not change the shape of a foot, though they can help with pain or stiffness. So we treat symptoms, not the look of an arch. Have the feet checked if they are painful, stiff, weak or numb, if only one foot is affected, if your child is struggling with walking or balance, or if the flat foot is new. Otherwise let them run.",
+    a: "Almost certainly not. [NHS guidance](https://www.nhs.uk/conditions/flat-feet/) is that [most children have flat feet when they are young](/blog/does-my-child-need-orthotics) and usually develop arches on the inner side of the foot between three and ten years of age, and that insoles will not change the shape of a foot, though they can help with pain or stiffness. So we treat symptoms, not the look of an arch. Have the feet checked if they are painful, stiff, weak or numb, if only one foot is affected, if your child is struggling with walking or balance, or if the flat foot is new. Otherwise let them run.",
   },
   {
     q: "My child walks on their tiptoes. Do they need a splint?",
