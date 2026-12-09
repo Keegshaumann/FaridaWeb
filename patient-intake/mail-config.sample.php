@@ -28,8 +28,8 @@ return array(
     'from_email'  => 'care@cajeebotes.com',
     'from_name'   => 'Farida Cajee-Botes Website',
 
-    // SMTP — cajeebotes.com email is on its own mail server (NOT Hostinger).
-    'smtp_host'   => 'mail.cajeebotes.com',
+    // SMTP — cajeebotes.com email is on Hostinger Email since 9 Dec 2026 (was SA Gateway).
+    'smtp_host'   => 'smtp.hostinger.com',
     'smtp_port'   => 465,          // 465 = SSL | 587 = STARTTLS
     'smtp_secure' => 'ssl',        // 'ssl' for 465, 'tls' for 587
     'smtp_user'   => 'care@cajeebotes.com',
