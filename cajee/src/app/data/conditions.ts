@@ -268,7 +268,7 @@ export const CONDITION_GUIDES: ConditionGuide[] = [
     h1: "Your Baby's Flat Head: What Helps, When to Worry, and Helmets",
     fullTitle: "Flat Head in Babies: When to Worry & Do Helmets Work?",
     description:
-      "A flat spot on a baby's head is common and usually improves as they grow. What helps at home, when to see a doctor, and what the evidence says about helmets.",
+      "A flat spot on a baby's head is common and usually improves as they grow. What helps at home, when to see a doctor, and what evidence says about helmets.",
     intro: `Some babies get a flat spot on the head a few months after birth, because they spend a lot of time lying down. It is usually nothing to worry about: it doesn't affect your baby's brain or development, and it usually gets better as they grow ([NHS](${NHS_FH})). This page is a guide, not a diagnosis.`,
     lead: {
       src: "/blog/baby-flat-head-shapes-from-above.webp",
