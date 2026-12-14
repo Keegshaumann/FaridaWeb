@@ -120,8 +120,8 @@ export function HomeVisitsPage() {
         "Your device is chosen against your real doorways, bed height, bathroom and stairs",
         "In hospital, the aim is to measure what you need to go home before discharge, not weeks afterwards",
         "The person who helps you every day can be in the room and be taught with their hands on the device",
-        "Compression measuring and fitting booked early in the day",
-        "Breast form fittings in private, in your own room, with your own bras to try against",
+        "[Compression measuring and fitting](/services/compression) booked early in the day",
+        "[Breast form fittings](/services/breast-prosthetics) in private, in your own room, with your own bras to try against",
       ]}
       availableServices={[
         "Assessment and measuring",

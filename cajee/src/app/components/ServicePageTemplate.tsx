@@ -7,6 +7,7 @@ import { ServiceProductsSection } from "./products/ServiceProductsSection";
 import type { ServiceSlug } from "../data/device-types";
 import { FaqSection, faqPageSchema, type Faq } from "./FaqSection";
 import { getPostBySlug } from "../data/blog-posts";
+import { RichText } from "./blog/RichText";
 
 interface ServicePageTemplateProps {
   title: string;
@@ -129,7 +130,7 @@ export function ServicePageTemplate({
                     <li key={index} className="flex items-start gap-3">
                       <Check className="h-6 w-6 text-[var(--accent-purple)] flex-shrink-0 mt-0.5" />
                       <span className="text-[var(--text-muted)] leading-relaxed">
-                        {benefit}
+                        <RichText text={benefit} />
                       </span>
                     </li>
                   ))}
