@@ -136,7 +136,7 @@ export function HomeVisitsPage() {
       additionalSections={<VisitDetails />}
       clinicalApproach="A home or hospital visit earns its place when travel is genuinely the obstacle, when a device has to be judged against a real staircase or bathroom door, or when a discharge date is coming. If you can be driven to Sandton comfortably, a rooms appointment is often the better choice: there is more stock to try, and prosthetic alignment work is faster where the bench and tools already are. Tell us the situation and we will say which makes more sense."
       seoTitle="Home and Hospital Visits"
-      seoFullTitle="Orthotist Home Visits Across Gauteng | Farida Cajee-Botes"
+      seoFullTitle="Orthotist Home Visits, Johannesburg to Pretoria | Cajee-Botes"
       seoDescription="Can't get to the rooms? Orthotist and prosthetist visits at home or in hospital across Johannesburg, Sandton, Midrand, Centurion and Pretoria."
       seoKeywords="orthotist home visits, prosthetist home visits, mobile orthotist Gauteng, orthotist hospital visits, home visit prosthetist Johannesburg, orthotist Pretoria, orthotist Centurion, orthotist Midrand"
     />
